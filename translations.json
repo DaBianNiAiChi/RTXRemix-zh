@@ -1,0 +1,209 @@
+{
+    "translations":  [
+                         {
+                             "en":  "DLSS Preset",
+                             "zh":  "DLSS预设",
+                             "len":  11
+                         },
+                         {
+                             "en":  "Min Light Bounces",
+                             "zh":  "最小光反弹",
+                             "len":  17
+                         },
+                         {
+                             "en":  "Max Light Bounces",
+                             "zh":  "最大光反弹",
+                             "len":  17
+                         },
+                         {
+                             "en":  "Particle Light",
+                             "zh":  "粒子光",
+                             "len":  14
+                         },
+                         {
+                             "en":  "Fullscreen",
+                             "zh":  "全屏",
+                             "len":  10
+                         },
+                         {
+                             "en":  "NIS Preset",
+                             "zh":  "NIS预设",
+                             "len":  10
+                         },
+                         {
+                             "en":  "RTX Neural Radiance Cache Quality",
+                             "zh":  "NRD缓存质量",
+                             "len":  33
+                         },
+                         {
+                             "en":  "TAA-U Preset",
+                             "zh":  "TAAU预设",
+                             "len":  12
+                         },
+                         {
+                             "en":  "NRD Denoising Quality",
+                             "zh":  "NRD降噪质量",
+                             "len":  21
+                         },
+                         {
+                             "en":  "Brightness##user",
+                             "zh":  "亮度##user",
+                             "len":  16
+                         },
+                         {
+                             "en":  "Settings Tabs",
+                             "zh":  "设置标签",
+                             "len":  13
+                         },
+                         {
+                             "en":  "Graphics",
+                             "zh":  "图形",
+                             "len":  8
+                         },
+                         {
+                             "en":  "Permissions",
+                             "zh":  "权限",
+                             "len":  11
+                         },
+                         {
+                             "en":  "Developer Settings Menu",
+                             "zh":  "开发者设置菜单",
+                             "len":  23
+                         },
+                         {
+                             "en":  "Save Settings",
+                             "zh":  "保存设置",
+                             "len":  13
+                         },
+                         {
+                             "en":  "\nSome settings may only take effect on next launch.",
+                             "zh":  "\n部分设置需重启生效。",
+                             "len":  52
+                         },
+                         {
+                             "en":  "No unsaved changes in user.conf.\nSome settings may only take effect on next launch.",
+                             "zh":  "无未保存更改。\n部分设置需重启生效。",
+                             "len":  84
+                         },
+                         {
+                             "en":  "Delete All User Settings",
+                             "zh":  "删除全部用户设置",
+                             "len":  24
+                         },
+                         {
+                             "en":  "Resets all user settings to their default values.",
+                             "zh":  "将所有用户设置恢复为默认值。",
+                             "len":  49
+                         },
+                         {
+                             "en":  "General performance settings. Enabling upscaling is recommended to significantly increase performance.",
+                             "zh":  "通用性能设置。建议开启超分辨率以提升性能。",
+                             "len":  102
+                         },
+                         {
+                             "en":  "General performance settings. Enabling the DLSS preset is recommended to significantly increase performance.",
+                             "zh":  "通用性能设置。建议开启DLSS预设以提升性能。",
+                             "len":  108
+                         },
+                         {
+                             "en":  "Preset Settings",
+                             "zh":  "预设设置",
+                             "len":  15
+                         },
+                         {
+                             "en":  "Upscaling Settings",
+                             "zh":  "超分辨率设置",
+                             "len":  18
+                         },
+                         {
+                             "en":  ", Render Resolution: ",
+                             "zh":  "，渲染分辨率：",
+                             "len":  21
+                         },
+                         {
+                             "en":  "Computed DLSS Mode: ",
+                             "zh":  "DLSS模式：",
+                             "len":  20
+                         },
+                         {
+                             "en":  "NIS Resolution Scale: ",
+                             "zh":  "NIS缩放比：",
+                             "len":  22
+                         },
+                         {
+                             "en":  "TAA-U Resolution Scale: ",
+                             "zh":  "TAAU缩放比：",
+                             "len":  24
+                         },
+                         {
+                             "en":  "Frame Generation Settings",
+                             "zh":  "帧生成设置",
+                             "len":  25
+                         },
+                         {
+                             "en":  "Latency Reduction Settings",
+                             "zh":  "延迟降低设置",
+                             "len":  26
+                         },
+                         {
+                             "en":  "Rendering-specific settings. Complexity of rendering may be adjusted to balance between performance and quality.",
+                             "zh":  "渲染设置。可调整复杂度以平衡性能与画质。",
+                             "len":  112
+                         },
+                         {
+                             "en":  "Path Tracing Settings",
+                             "zh":  "路径追踪设置",
+                             "len":  21
+                         },
+                         {
+                             "en":  "Controls the quality of particles in indirect (reflection/GI) rays.",
+                             "zh":  "控制间接光（反射/GI）中粒子质量。",
+                             "len":  67
+                         },
+                         {
+                             "en":  "RTX Volumetrics Settings",
+                             "zh":  "RTX体积雾设置",
+                             "len":  24
+                         },
+                         {
+                             "en":  "Post Effect Settings",
+                             "zh":  "后处理设置",
+                             "len":  20
+                         },
+                         {
+                             "en":  "Enable Post Effects",
+                             "zh":  "启用后处理",
+                             "len":  19
+                         },
+                         {
+                             "en":  "Enable Motion Blur",
+                             "zh":  "启用动态模糊",
+                             "len":  18
+                         },
+                         {
+                             "en":  "Enable Chromatic Aberration",
+                             "zh":  "启用色差效果",
+                             "len":  27
+                         },
+                         {
+                             "en":  "Enable Vignette",
+                             "zh":  "启用暗角",
+                             "len":  15
+                         },
+                         {
+                             "en":  "Other Settings",
+                             "zh":  "其他设置",
+                             "len":  14
+                         },
+                         {
+                             "en":  "Content-specific settings. Allows control of what types of assets Remix should replace (if any).",
+                             "zh":  "内容设置。控制Remix替换的资源类型。",
+                             "len":  96
+                         },
+                         {
+                             "en":  "Enable All Enhanced Assets",
+                             "zh":  "启用全部增强资源",
+                             "len":  26
+                         }
+                     ]
+}

@@ -1,12 +1,12 @@
-﻿MIT License
+MIT License
 
 Copyright (c) 2026 DaBianNiAiChi
 
-This project is a Chinese localization patch for the RTX Remix renderer
+This project is a Chinese localization of the RTX Remix renderer
 (d3d9.dll) shipped with the rtx-remix-renderer Minecraft mod.
 The original RTX Remix software is Copyright (c) NVIDIA Corporation and
 its contributors and is licensed under the MIT License.
-See https://github.com/NVIDIAGameWorks/rtx-remix for the upstream project.
+See https://github.com/NVIDIAGameWorks/rtx-remix-minecraft for the upstream project.
 
 Permission is hereby granted, free of charge, to any person obtaining a copy
 of this software and associated documentation files (the "Software"), to deal

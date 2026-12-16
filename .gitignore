@@ -1,0 +1,4 @@
+# 大文件（约 590MB）用 GitHub Release 附件上传，不进 git 历史
+*.dll
+*.ttf
+*.jar

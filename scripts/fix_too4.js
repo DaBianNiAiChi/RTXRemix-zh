@@ -1,0 +1,12 @@
+﻿const fs=require('fs');
+let buf=fs.readFileSync('C:/Users/DaBianNiAiChi/Desktop/ghidra-rtxremix/d3d9.zhall.bak');
+const arr=JSON.parse(fs.readFileSync('C:/Users/DaBianNiAiChi/Desktop/ghidra-rtxremix/all_eng.json','utf8'));
+const fix={426:'检查失败：!file就绪'};
+for(const [k,z] of Object.entries(fix)){
+  const [off,len,en]=arr[+k];
+  const zb=Buffer.from(z,'utf8'); let e=off+len, j=e+1; while(j<buf.length&&buf[j]===0&&j-off<800)j++;
+  const avail=j-off;
+  console.log(k,'need',zb.length+1,'avail',avail, zb.length+1<=avail?'OK':'TOO LONG');
+  if(zb.length+1<=avail){ zb.copy(buf,off); buf.fill(0,off+zb.length,Math.max(e+1,off+zb.length+1)); }
+}
+fs.writeFileSync('C:/Users/DaBianNiAiChi/Desktop/ghidra-rtxremix/d3d9.zhall.bak', buf);

@@ -9,14 +9,25 @@
 
 ## 下载 / Download
 
-见 [Releases](../../releases) 页面。
+见 [Releases](../../releases) 页面。共有两个版本，**按你的平台选**：
 
-- **最终模组（下载这个）**：`rtx-remix-renderer-0.1.1-zh.jar` —— 直接放进 `.minecraft/mods/`，和原版模组二选一。
+| 版本 | 文件名 | 大小 | 适用平台 |
+|---|---|---|---|
+| **精简版（推荐）** | `rtx-remix-renderer-0.1.1-zh-lite.jar` | 596.1 MB | **Windows x64**（绝大多数人） |
+| **完整版** | `rtx-remix-renderer-0.1.1-zh.jar` | 988.1 MB | **ARM 平台**（Windows ARM / macOS ARM / Linux ARM） |
+
+**Windows x64 用户下载精简版即可，功能与完整版完全相同。**
+
+**如果你用的是 ARM 版 Windows，不要下精简版（精简版去掉了 ARM 原生库），请下载完整版。**
+
+> 精简版去掉了整个 `native/remix-sdk-arm64/` 目录（826 MB 解压 / 约 392 MB 压缩）和两个 `crashpad_handler.exe`。
+> 原因：CurseForge 不允许 jar 内包含 `.exe`；且 ARM 库在 Windows x64 上不会被加载。
+> 汉化版 `d3d9.dll` 与完整版逐字节一致（SHA256 `C64C5722…`）。
 
 ### 安装
 
 1. 删除或移开原版 `rtx-remix-renderer-0.1.1.jar`
-2. 把 `rtx-remix-renderer-0.1.1-zh.jar` 放到 `versions/<版本>/mods/`
+2. 把下载的 jar 放到 `versions/<版本>/mods/`
 
 ---
 
@@ -100,6 +111,7 @@ rs   0x13e200
 ## 已知限制
 
 - 只针对 rtx-remix-renderer 0.1.1 的 win64 d3d9.dll
+- 精简版不含 ARM 原生库，ARM 用户请下载完整版
 - 游戏内少量 UI 标签仍为英文（日志类为主）
 
 ---
